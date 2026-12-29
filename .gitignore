@@ -1,0 +1,23 @@
+# Competition data (download from Kaggle after accepting the rules)
+data/
+*.zip
+
+# Kaggle kernel push folder and credentials
+kaggle-push/
+kaggle*.json
+.env
+
+# Model / OOF checkpoints and generated submissions
+*.npz
+*.npy
+submission.parquet
+
+# Caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
